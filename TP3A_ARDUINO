@@ -24,9 +24,9 @@ void loop() {
   }
   else {
     float distance = (duree * 343 / 10000)/2;
-    Serial.println("Distance :");
+    Serial.print("Distance : ");
     Serial.print(distance);
-    Serial.println("cm");
+    Serial.println(" cm");
   }
 
   delay(100);
